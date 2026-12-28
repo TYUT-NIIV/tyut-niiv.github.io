@@ -13,7 +13,7 @@
   <meta property="og:image" content="{{ site.url }}/assets/drone-robot-dvs-wide.webp">
   <meta property="og:image:alt" content="Illustration of a drone and quadruped robot inspecting a factory.">
   <link rel="icon" href="/assets/biiv.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v={{ site.github.build_revision | default: 'group' }}">
 </head>
 <body id="biiv-lab">
   <a class="skip" href="#main">Skip to content</a>
@@ -30,7 +30,7 @@
 <nav aria-label="Main navigation">
 <a class="bi-button" {% if page.section == 'home' %}aria-current="page"{% endif %} href="/">Home</a>
 <a class="bi-button" {% if page.section == 'research' %}aria-current="page"{% endif %} href="/research/">Research</a>
-<a class="bi-button" {% if page.section == 'people' %}aria-current="page"{% endif %} href="/people/">People</a>
+<a class="bi-button" {% if page.section == 'group' %}aria-current="page"{% endif %} href="/people/">Group</a>
 <a class="bi-button" {% if page.section == 'papers' %}aria-current="page"{% endif %} href="/publications/">Publications<span class="bi-plus"> &amp; Code</span></a>
 <a class="bi-button" {% if page.section == 'data' %}aria-current="page"{% endif %} href="/datasets/">Datasets</a>
 </nav>

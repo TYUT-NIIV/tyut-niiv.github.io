@@ -1,30 +1,40 @@
 ---
 layout: default
-section: people
-title: People | BIIV Lab
+section: group
+title: Research Group | BIIV Lab
 description: Meet Prof. Hao Guo and the faculty of BIIV Lab at Taiyuan University of Technology.
 permalink: /people/
 ---
-<div class="bi-content bi-inner">
-<h1 class="page-title">People</h1>
+<div class="bi-group-banner"><h1 class="bi-content">Research Group</h1></div>
+<div class="bi-content bi-inner bi-group">
 <section aria-labelledby="bi-piname" class="bi-profile" id="pi">
+<img class="bi-portrait" src="https://ccst.tyut.edu.cn/__local/7/28/CC/74AA2B16AFD6BCC96DDB005CCAE_E7D1D1EE_29849.png" width="162" height="220" alt="" onerror="this.hidden=true">
 <div class="bi-picopy">
 <div class="bi-kicker">Principal Investigator</div>
-<h3 id="bi-piname">Hao Guo</h3>
+<h2 id="bi-piname">Hao Guo</h2>
 <p class="bi-role">Professor · PhD Supervisor · Head of the Department of Artificial Intelligence</p>
-<p>Hao Guo leads BIIV Lab at Taiyuan University of Technology. His research spans brain informatics, brain-inspired sensing and computing, and industrial intelligence.</p>
-<p>His group studies how to combine visual sensing and computation for applications such as drone perception and industrial inspection.</p>
+<p>Hao Guo leads BIIV Lab at Taiyuan University of Technology. His research spans brain informatics, brain-inspired sensing and computing, and industrial intelligence. His group studies how to combine visual sensing and computation for applications such as drone perception and industrial inspection.</p>
 <div class="bi-actions"><a href="https://ccst.tyut.edu.cn/info/2127/8338.htm" rel="noopener noreferrer" target="_blank">Faculty profile ↗</a><a href="mailto:guohao@tyut.edu.cn">guohao@tyut.edu.cn</a></div>
 </div>
 </section>
 <div class="bi-roster">
-<section data-group="faculty" id="faculty"><h2>Faculty</h2>
-<ul aria-label="Faculty members">{% for member in site.data.faculty %}
-  <li><a href="{{ member.url | escape }}" target="_blank" rel="noopener noreferrer">{{ member.name | escape }} ↗</a>
-  {% if member.news %}<a class="bi-report" href="{{ member.news | escape }}" target="_blank" rel="noopener noreferrer">College news ↗</a>{% endif %}</li>
-{% endfor %}</ul>
+<section data-group="faculty" id="faculty" aria-labelledby="bi-faculty">
+  <h2 id="bi-faculty">Faculty</h2>
+  <ul aria-label="Faculty members">
+    {% for member in site.data.faculty %}
+    <li>
+      {% if member.portrait %}<img class="bi-portrait" src="{{ member.portrait | escape }}" width="144" height="172" alt="" onerror="this.hidden=true">{% endif %}
+      <h3>{{ member.name | escape }}</h3>
+      <p>{{ member.title | escape }}</p>
+      <div class="bi-actions">
+        <a href="{{ member.url | escape }}" aria-label="Faculty profile for {{ member.name | escape }}" target="_blank" rel="noopener noreferrer">Faculty profile ↗</a>
+        {% if member.news %}<a href="{{ member.news | escape }}" target="_blank" rel="noopener noreferrer">College news ↗</a>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
 </section>
-<section data-group="masters"><h2>Master’s Students</h2></section>
-<section data-group="phd"><h2>PhD Students</h2></section>
+<section data-group="phd" id="phd"><h2>PhD Students</h2></section>
+<section data-group="masters" id="masters"><h2>Master’s Students</h2></section>
 </div>
 </div>
