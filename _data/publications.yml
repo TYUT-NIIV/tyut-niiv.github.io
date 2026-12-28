@@ -1,0 +1,43 @@
+- id: spik-nerf-v2
+  category: NeurIPS 2026 · Accepted
+  title: 'Spik-NeRF v2: Pushing the Limit of Spiking Neural Radiance Fields with ±I-LIF'
+  details:
+  - <a class="bi-button" href="/people/#faculty">Chen Cheng</a> et al.
+  links:
+  - text: College news
+    url: https://ccst.tyut.edu.cn/info/2124/16021.htm
+    external: true
+- id: istastack
+  category: IEEE TIP 2026 · Collaborative work
+  title: 'ISTASTrack: Bridging ANN and SNN via ISTA Adapter for RGB-Event Tracking'
+  details:
+  - Siying Liu, Zikai Wang, et al.
+  links:
+  - text: Project
+    url: /projects/istastack/
+    external: false
+  - text: Paper
+    url: https://doi.org/10.1109/TIP.2026.3694138
+    external: true
+  - text: Preprint
+    url: https://arxiv.org/abs/2509.09977
+    external: true
+  - text: Code
+    url: https://github.com/lsying009/ISTASTrack
+    external: true
+- id: fenet
+  category: IEEE TCSVT 2026
+  title: An RGB-Event Hierarchical Fusion Enhancement Network for Object Detection
+  links:
+  - text: Paper
+    url: https://doi.org/10.1109/TCSVT.2026.3702213
+    external: true
+  - text: College news
+    url: https://ccst.tyut.edu.cn/info/2124/15651.htm
+    external: true
+  - text: Repository · Code in preparation
+    url: https://github.com/wkydawang/FENET
+    external: true
+  - text: DSEC-D dataset
+    url: /datasets/#dsec-d
+    external: false

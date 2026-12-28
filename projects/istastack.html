@@ -1,0 +1,30 @@
+---
+layout: default
+section: papers
+title: ISTASTrack | BIIV Lab
+description: ISTASTrack connects artificial and spiking neural networks for RGB-event tracking. Explore the paper, code and training instructions.
+permalink: /projects/istastack/
+---
+<div class="bi-content bi-inner">
+<div class="bi-crumb"><a class="bi-button" href="/publications/">← Publications &amp; Code</a> / Collaborative work</div>
+<div class="bi-project">
+<div class="bi-kicker">IEEE Transactions on Image Processing · 2026</div>
+<h1 class="page-title">ISTASTrack</h1>
+<h3>Bridging ANN and SNN via ISTA Adapter for RGB-Event Tracking</h3>
+<p>Siying Liu, Zikai Wang, Hanle Zheng, Yifan Hu, Xilin Wang, Qingkai Yang, Jibin Wu, <a class="bi-button" href="/people/#pi">Hao Guo</a>, Lei Deng</p>
+<div class="bi-actions"><a class="bi-mainlink" href="https://doi.org/10.1109/TIP.2026.3694138" rel="noopener noreferrer" target="_blank">Paper ↗</a><a class="bi-mainlink" href="https://github.com/lsying009/ISTASTrack" rel="noopener noreferrer" target="_blank">Code ↗</a><a href="https://arxiv.org/abs/2509.09977" rel="noopener noreferrer" target="_blank">Preprint ↗</a><a href="https://github.com/lsying009/ISTASTrack#citation" rel="noopener noreferrer" target="_blank">Cite ↗</a></div>
+</div>
+<div class="bi-scheme">
+<div><strong>RGB frames</strong><span>Appearance</span></div>
+<i aria-hidden="true">+</i>
+<div><strong>Events</strong><span>Brightness changes</span></div>
+<i aria-hidden="true">→</i>
+<div><strong>ISTA adapter</strong><span>Feature fusion</span></div>
+<i aria-hidden="true">→</i>
+<div><strong>Tracking</strong><span>Object location</span></div>
+</div>
+<article><h3>Research question</h3><p>RGB frames capture appearance, while event cameras register changes in brightness. How can a tracker combine these signals to follow the same object over time?</p></article>
+<article><h3>Method and code</h3><p>The ISTA adapter connects an artificial neural network to a spiking neural network. It aligns their features in time and combines them for tracking.</p>
+<div class="bi-actions"><a href="https://github.com/lsying009/ISTASTrack#data-preparation" rel="noopener noreferrer" target="_blank">Data preparation ↗</a><a href="https://github.com/lsying009/ISTASTrack#training" rel="noopener noreferrer" target="_blank">Training ↗</a><a href="https://github.com/lsying009/ISTASTrack#testing" rel="noopener noreferrer" target="_blank">Testing ↗</a></div>
+</article>
+</div>

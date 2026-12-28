@@ -1,0 +1,55 @@
+---
+layout: default
+section: home
+title: BIIV Lab | Taiyuan University of Technology
+description: Brain-Inspired Intelligence and Industrial Vision Lab at Taiyuan University of Technology, led by Prof. Hao Guo.
+permalink: /
+---
+<div>
+<div aria-label="About the lab" class="bi-hero">
+<div class="bi-art"><img alt="A drone flies toward the viewer as a quadruped robot crosses a factory floor. Red and blue dots trace the spinning rotors and moving legs in this AI illustration." fetchpriority="high" height="724" src="/assets/drone-robot-dvs-wide.webp" width="3258"/></div>
+<div class="bi-intro">
+<div class="bi-kicker">Taiyuan University of Technology</div>
+<h1>Brain-Inspired Intelligence<br/>and Industrial Vision Lab</h1>
+<p>Led by Prof. Hao Guo, we study how machines see and respond to fast motion and changing light.</p>
+<div class="bi-actions"><a class="bi-button" href="/people/">Meet the team →</a><a class="bi-button" href="/research/">Our research →</a></div>
+</div>
+</div>
+<div class="bi-content">
+<div class="bi-topics">
+<a class="bi-button" href="/research/#computing"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"></path><path d="M9 13a4.5 4.5 0 0 0 3-4"></path><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"></path><path d="M3.477 10.896a4 4 0 0 1 .585-.396"></path><path d="M6 18a4 4 0 0 1-1.967-.516"></path><path d="M12 13h4"></path><path d="M12 18h6a2 2 0 0 1 2 2v1"></path><path d="M12 8h8"></path><path d="M16 8V5a2 2 0 0 1 2-2"></path><circle cx="16" cy="13" r=".5"></circle><circle cx="18" cy="3" r=".5"></circle><circle cx="20" cy="21" r=".5"></circle><circle cx="20" cy="8" r=".5"></circle></svg>Brain-Inspired Computing</a>
+<a class="bi-button" href="/research/#vision"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="1"></circle><path d="M18.944 12.33a1 1 0 0 0 0-.66 7.5 7.5 0 0 0-13.888 0 1 1 0 0 0 0 .66 7.5 7.5 0 0 0 13.888 0"></path></svg>Multimodal Vision</a>
+<a class="bi-button" href="/research/#perception"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M12 20v2"></path><path d="M12 2v2"></path><path d="M17 20v2"></path><path d="M17 2v2"></path><path d="M2 12h2"></path><path d="M2 17h2"></path><path d="M2 7h2"></path><path d="M20 12h2"></path><path d="M20 17h2"></path><path d="M20 7h2"></path><path d="M7 20v2"></path><path d="M7 2v2"></path><rect height="16" rx="2" width="16" x="4" y="4"></rect><rect height="8" rx="1" width="8" x="8" y="8"></rect></svg>Industrial Perception</a>
+</div>
+<div class="bi-titleline"><h2>Selected Work</h2>
+<div class="bi-actions"><a class="bi-button" href="/publications/">All papers →</a><a class="bi-button" href="/datasets/">Datasets →</a></div>
+</div>
+<div class="bi-row"><div class="bi-cat">IEEE TIP 2026</div>
+<div><h3>ISTASTrack</h3><p>Tracking objects with artificial and spiking neural networks</p></div>
+<a class="bi-button" href="/projects/istastack/">Project →</a>
+</div>
+<div class="bi-row"><div class="bi-cat">NeurIPS 2026</div>
+<div><h3>Spik-NeRF v2</h3><p>Rendering 3D scenes with signed spikes</p></div>
+<a class="bi-button" href="/publications/#spik-nerf-v2">View paper →</a>
+</div>
+<div class="bi-row"><div class="bi-cat">Dataset</div>
+<div><h3>DSEC-D</h3><p>RGB and event data for object detection under varying light conditions</p></div>
+<a class="bi-button" href="/datasets/#dsec-d">Explore dataset →</a>
+</div>
+<section aria-labelledby="bi-news-heading" class="bi-news" lang="en">
+<h2 id="bi-news-heading">News</h2>
+<ul>{% for item in site.data.news %}
+  <li><time datetime="{{ item.date }}">{{ item.date | date: "%b %d, %Y" }}</time>
+    <a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">{{ item.text | escape }} <span aria-hidden="true">↗</span></a>
+  </li>
+{% endfor %}</ul>
+</section>
+<section aria-labelledby="bi-contact-heading" id="contact">
+<h2 id="bi-contact-heading">Contact &amp; Admissions</h2>
+<div class="bi-contactline">
+<p>For research collaborations and graduate inquiries, contact <a href="https://ccst.tyut.edu.cn/info/2127/8338.htm" rel="noopener noreferrer" target="_blank">Prof. Hao Guo ↗</a></p>
+<a class="bi-email" href="mailto:guohao@tyut.edu.cn">guohao@tyut.edu.cn</a>
+</div>
+</section>
+</div>
+</div>

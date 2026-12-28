@@ -1,0 +1,33 @@
+- id: dsec-d
+  category: Object detection · RGB + events
+  title: DSEC-D
+  details:
+  - DSEC-D contains 60 sequences, 70,739 images and over 250,000 annotations for object detection under varying light conditions.
+    The accompanying paper introduces FENET, a hierarchical fusion network.
+  links:
+  - text: Examples and overview
+    url: https://ccst.tyut.edu.cn/info/2124/15651.htm
+    external: true
+  - text: FENET paper
+    url: /publications/#fenet
+    external: false
+- id: gareud
+  category: Open dataset · RGB + events
+  title: GAREUD · Ground-Aerial RGB-Event UAV Dataset
+  details:
+  - Haoji Xia et al.
+  - GAREUD pairs RGB images with event streams and UAV annotations from ground-to-air and air-to-air viewpoints. The release includes
+    raw recordings, processed sequences and simulated data.
+  links:
+  - text: Download
+    url: https://github.com/coconut-xia/GAREUD#download
+    external: true
+  - text: Repository
+    url: https://github.com/coconut-xia/GAREUD
+    external: true
+  - text: Reading example
+    url: https://github.com/coconut-xia/GAREUD#reading-example
+    external: true
+  - text: Cite
+    url: https://github.com/coconut-xia/GAREUD#suggested-citation
+    external: true

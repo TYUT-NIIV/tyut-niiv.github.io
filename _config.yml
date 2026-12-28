@@ -1,0 +1,8 @@
+title: BIIV Lab
+url: "https://tyut-biiv-lab.github.io"
+baseurl: ""
+lang: en
+theme: null
+exclude:
+  - README.md
+  - THIRD_PARTY_NOTICES.txt

@@ -1,0 +1,24 @@
+---
+layout: default
+section: data
+title: Datasets | BIIV Lab
+description: Research datasets for RGB and event vision, with examples, papers, downloads and citation information.
+permalink: /datasets/
+---
+<div class="bi-content bi-inner">
+<h1 class="page-title">Datasets</h1>
+
+
+{% for item in site.data.datasets %}
+  <article id="{{ item.id | escape }}">
+    <div class="bi-kicker">{{ item.category | escape }}</div>
+    <h3>{{ item.title | escape }}</h3>
+    {% for detail in item.details %}<p>{{ detail }}</p>{% endfor %}
+    <div class="bi-actions">
+      {% for link in item.links %}
+        {% if link.external %}<a href="{{ link.url | escape }}" target="_blank" rel="noopener noreferrer">{{ link.text | escape }} ↗</a>
+        {% else %}<a href="{{ link.url | escape }}">{{ link.text | escape }} →</a>{% endif %}
+      {% endfor %}
+    </div>
+  </article>
+{% endfor %}</div>

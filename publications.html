@@ -1,0 +1,25 @@
+---
+layout: default
+section: papers
+title: Publications & Code | BIIV Lab
+description: Research papers, project pages and code from BIIV Lab and its collaborators.
+permalink: /publications/
+---
+<div class="bi-content bi-inner">
+<h1 class="page-title">Publications &amp; Code</h1>
+
+
+
+{% for item in site.data.publications %}
+  <article id="{{ item.id | escape }}">
+    <div class="bi-kicker">{{ item.category | escape }}</div>
+    <h3>{{ item.title | escape }}</h3>
+    {% for detail in item.details %}<p>{{ detail }}</p>{% endfor %}
+    <div class="bi-actions">
+      {% for link in item.links %}
+        {% if link.external %}<a href="{{ link.url | escape }}" target="_blank" rel="noopener noreferrer">{{ link.text | escape }} ↗</a>
+        {% else %}<a href="{{ link.url | escape }}">{{ link.text | escape }} →</a>{% endif %}
+      {% endfor %}
+    </div>
+  </article>
+{% endfor %}</div>
