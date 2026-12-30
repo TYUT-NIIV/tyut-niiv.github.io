@@ -28,13 +28,21 @@ permalink: /people/
       <p>{{ member.title | escape }}</p>
       <div class="bi-actions">
         <a href="{{ member.url | escape }}" aria-label="Faculty profile for {{ member.name | escape }}" target="_blank" rel="noopener noreferrer">Faculty profile ↗</a>
-        {% if member.news %}<a href="{{ member.news | escape }}" target="_blank" rel="noopener noreferrer">College news ↗</a>{% endif %}
+        {% if member.news %}<a href="{{ member.news | escape }}" target="_blank" rel="noopener noreferrer">Official Announcement ↗</a>{% endif %}
       </div>
     </li>
     {% endfor %}
   </ul>
 </section>
-<section data-group="phd" id="phd"><h2>PhD Students</h2></section>
-<section data-group="masters" id="masters"><h2>Master’s Students</h2></section>
+{% for group in site.data.students %}
+  {% if group.names.size > 0 %}
+  <section data-group="{{ group.id }}" id="{{ group.id }}">
+    <h2>{{ group.title | escape }}</h2>
+    <ul>
+      {% for name in group.names %}<li>{{ name | escape }}</li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+{% endfor %}
 </div>
 </div>

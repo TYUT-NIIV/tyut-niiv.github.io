@@ -2,14 +2,15 @@
 
 [Lab website](https://tyut-niiv.github.io/) · [GitHub organization](https://github.com/TYUT-NIIV)
 
-The Neuro-inspired Industrial Vision Lab is based at Taiyuan University of Technology.
+The Neuromorphic Intelligence and Industrial Vision Lab is based at Taiyuan University of Technology.
 
 ## Updating the site
 
 GitHub Pages builds the site with Jekyll from the root of the main branch. Each page has a permanent URL defined in its front matter.
 
 - Add announcements at the top of _data/news.yml using a quoted ISO date and an English sentence.
-- Edit `_data/faculty.yml` to maintain faculty names, titles, profile links and optional portrait URLs. The Group page (`people.html`) keeps the original `/people/` address. It lists the principal investigator, faculty, PhD students and master’s students in that order.
+- Edit `_data/faculty.yml` to maintain faculty names, titles, profile links and optional portrait URLs. The Group page (`people.html`) keeps the original `/people/` address. It lists the principal investigator and faculty first.
+- Add student names to the appropriate list in `_data/students.yml`. The PhD and master’s sections appear only when their lists contain names.
 - Edit _data/publications.yml or _data/datasets.yml to add a record. Preserve existing IDs so links to individual records continue to work. Mark external links with external: true.
 - Edit index.html to choose the featured work. Project pages live under projects/.
 

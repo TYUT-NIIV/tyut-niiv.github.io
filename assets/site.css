@@ -148,8 +148,10 @@ a:focus-visible{outline:3px solid #e18422;outline-offset:3px}
  #niiv-lab .bi-hero .bi-kicker{gap:4px;align-items:start;flex-direction:column}
  #niiv-lab .bi-hero .bi-kicker span{padding:0;border:0}
 }
-@container (max-width:680px){
- #niiv-lab .bi-window header{gap:6px;padding-block:10px}
+@container (min-width:760px) and (max-width:840px){
+ #niiv-lab .bi-art img{object-position:43% center}
+}
+@container (max-width:759px){
  #niiv-lab .bi-window .bi-hero{padding:23px 5% calc(43cqw + 18px);align-items:start}
  #niiv-lab .bi-art{top:auto;height:43cqw}
  #niiv-lab .bi-art img{object-position:78% center}
@@ -158,6 +160,9 @@ a:focus-visible{outline:3px solid #e18422;outline-offset:3px}
  #niiv-lab .bi-window .bi-hero h1{font-size:clamp(20px,6.75cqw,32px);margin:9px 0}
  #niiv-lab .bi-window .bi-hero p{padding:0;font-size:14px;max-width:32em}
  #niiv-lab .bi-window .bi-hero .bi-actions{margin-top:11px}
+}
+@container (max-width:680px){
+ #niiv-lab .bi-window header{gap:6px;padding-block:10px}
  #niiv-lab .bi-news li{grid-template-columns:1fr;row-gap:1px}
  #niiv-lab .bi-row{grid-template-columns:1fr auto;gap:4px 8px}
  #niiv-lab .bi-row>:nth-child(2){grid-area:2/1/3/3}

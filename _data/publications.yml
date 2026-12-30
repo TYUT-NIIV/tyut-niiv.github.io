@@ -4,7 +4,7 @@
   details:
   - <a class="bi-button" href="/people/#faculty">Chen Cheng</a> et al.
   links:
-  - text: College news
+  - text: Official Announcement
     url: https://ccst.tyut.edu.cn/info/2124/16021.htm
     external: true
 - id: istastack
@@ -13,7 +13,7 @@
   details:
   - Siying Liu, Zikai Wang, et al.
   links:
-  - text: Project
+  - text: Project Page
     url: /projects/istastack/
     external: false
   - text: Paper
@@ -28,11 +28,13 @@
 - id: fenet
   category: IEEE TCSVT 2026
   title: An RGB-Event Hierarchical Fusion Enhancement Network for Object Detection
+  details:
+  - Kaiyi Wang et al.
   links:
   - text: Paper
     url: https://doi.org/10.1109/TCSVT.2026.3702213
     external: true
-  - text: College news
+  - text: Official Announcement
     url: https://ccst.tyut.edu.cn/info/2124/15651.htm
     external: true
   - text: Repository · Code in preparation
