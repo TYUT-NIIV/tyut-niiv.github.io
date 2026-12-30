@@ -2,7 +2,7 @@
 
 [Lab website](https://tyut-niiv.github.io/) · [GitHub organization](https://github.com/TYUT-NIIV)
 
-The Brain-Inspired Intelligence and Industrial Vision Lab is based at Taiyuan University of Technology.
+The Neuro-inspired Industrial Vision Lab is based at Taiyuan University of Technology.
 
 ## Updating the site
 
